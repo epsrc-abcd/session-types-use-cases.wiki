@@ -85,14 +85,16 @@ Requirement 9 is obligatory for at least one implementation tool
 |Implementation | Session Java: | Ray |
 |		 | Mungo:	 | Ornela |
 |		 | LINKS:	 | Sam |
-|
 
-		Usecase:	Redis				Domain: Data Structures and Algorithms
-		Responsibility:	Roly
-		Requirements:	Physical Language Description
-				Scribble
-				State Machine
-		Implementation: Mungo
+
+
+|Usecase:	 | Redis |Domain: Data Structures and Algorithms|
+|--------- | ----------------------------- | -----------------------------|
+|Responsibility: | Roly  | | 
+|Requirements: | Physical Language Description | |
+|| Scribble | |
+| | State Machine| |
+|Implementation: | Mungo | |
 
 
 		Usecase:	Domain Name System		Domain: Network Protocols
