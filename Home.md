@@ -35,15 +35,15 @@ the Scribble protocol for Buyer-Seller
 1.  		State Machine
 1.  		Any other visual representation
 1.  		Implementation
-1.*                         LINKS
-*  			  SILL
-*  			  Haskell
-*  			  Mungo
-*  			  Session Java
-*  			  Python
-* 			  MPI
-* 			  Erlang
-* 			  se-pi
+* *                         LINKS
+* *  			  SILL
+* *  			  Haskell
+* *  			  Mungo
+* *  			  Session Java
+* *  			  Python
+* * 			  MPI
+* * 			  Erlang
+* * 			  se-pi
 
 
 		Requirement 1 is obligatory
