@@ -26,26 +26,26 @@ the Scribble protocol for Buyer-Seller
 
 
 #Repository Requirements:
-1. 		Physical Language Description
-1. 		Session Type
-1. 		Scribble
-1. 		Pabble
-1. 		Typestate
+1. * 1. 		Physical Language Description
+1. * 1. 		Session Type
+1. * 1. 		Scribble
+1. * 1. 		Pabble
+1. * 1. 		Typestate
 
-1. 		Global Graphs
-1. 		State Machine
-1. 		Any other visual representation
+1. * 1. 		Global Graphs
+1. * 1. 		State Machine
+1. * 1. 		Any other visual representation
 
-1. 		Implementation
-1.                        LINKS
-1. 			  SILL
-1. 			  Haskell
-1. 			  Mungo
-1. 			  Session Java
-1. 			  Python
-1. 			  MPI
-1. 			  Erlang
-1. 			  se-pi
+1. * 1. 		Implementation
+1. * 1.                        LINKS
+1. * 1. 			  SILL
+1. * 1. 			  Haskell
+1. * 1. 			  Mungo
+1. * 1. 			  Session Java
+1. * 1. 			  Python
+1. * 1. 			  MPI
+1. * 1. 			  Erlang
+1. * 1. 			  se-pi
 
 
 		Requirement 1 is obligatory
