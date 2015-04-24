@@ -1,15 +1,15 @@
 Welcome to the session-types-use-cases wiki!
 Use-cases for Sessions
 
-Objective:
-		Compile a set of use-cases for sessions
+#Objective:
+	Compile a set of use-cases for sessions
 
-Coordinating Commitee:
+#Coordinating Commitee:
 		Dimitrios Kouzapas
 		Rumyana Neykova
 		Sam Lindley
 
-Repository Link:
+#Repository Link:
 		https://github.com/epsrc-abcd/session-types-use-cases
 
 #Repository:
@@ -19,9 +19,9 @@ Repository Link:
 		Each sub-folder of each use-case will include one
 		use-case requirement.
 
-		e.g.*folder SMTP/Mungo contains the implementation of the SMTP
+		e.g.folder SMTP/Mungo contains the implementation of the SMTP
                  usecase in Mungo
-		*folder Buyer-Seller/Scribble contains the Scribble protocol for Buyer-Seller
+		folder Buyer-Seller/Scribble contains the Scribble protocol for Buyer-Seller
 
 
 #Repository Requirements:
