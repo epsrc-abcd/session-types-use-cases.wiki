@@ -81,12 +81,11 @@ Requirement 9 is obligatory for at least one implementation tool
 | Usecase: | Simple Mail Transfer Protocol |	Domain: Network Protocols |
 |--------- | ----------------------------- | -----------------------------|
 | Requirements: | Physical Language Description (rfc reference) |
-|--------- | ----------------------------- | -----------------------------|
 |		| Scribble                                      |
-		Implementation:
-				Session Java:	Ray
-				Mungo:		Ornela
-				LINKS:		Sam
+|Implementation: | Session Java: | Ray |
+|		 | Mungo:	 | Ornela |
+|		 | LINKS:	 | Sam |
+|
 
 		Usecase:	Redis				Domain: Data Structures and Algorithms
 		Responsibility:	Roly
