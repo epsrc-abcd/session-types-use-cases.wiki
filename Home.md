@@ -37,15 +37,15 @@ the Scribble protocol for Buyer-Seller
 1. 		Any other visual representation
 
 1. 		Implementation
-			- LINKS
-			- SILL
-			- Haskell
-			- Mungo
-			- Session Java
-			- Python
-			- MPI
-			- Erlang
-			- se-pi
+1.                        LINKS
+1. 			  SILL
+1. 			  Haskell
+1. 			  Mungo
+1. 			  Session Java
+1. 			  Python
+1. 			  MPI
+1. 			  Erlang
+1. 			  se-pi
 
 
 		Requirement 1 is obligatory
