@@ -19,9 +19,10 @@ Use-cases for Sessions
 		Each sub-folder of each use-case will include one
 		use-case requirement.
 
-		e.g.folder SMTP/Mungo contains the implementation of the SMTP
-                 usecase in Mungo
-		folder Buyer-Seller/Scribble contains the Scribble protocol for Buyer-Seller
+e.g.folder SMTP/Mungo contains the implementation of the SMTP
+usecase in Mungo
+folder Buyer-Seller/Scribble contains 
+the Scribble protocol for Buyer-Seller
 
 
 #Repository Requirements:
