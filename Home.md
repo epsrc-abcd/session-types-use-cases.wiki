@@ -35,7 +35,7 @@ the Scribble protocol for Buyer-Seller
 1.  		State Machine
 1.  		Any other visual representation
 1.  		Implementation
-*                         LINKS
+1.*                         LINKS
 *  			  SILL
 *  			  Haskell
 *  			  Mungo
