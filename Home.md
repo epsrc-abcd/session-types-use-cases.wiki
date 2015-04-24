@@ -25,7 +25,6 @@ Repository:
 
 Repository Requirements:
 		1. Physical Language Description
-	
 		2. Session Type
 		3. Scribble
 		4. Pabble
