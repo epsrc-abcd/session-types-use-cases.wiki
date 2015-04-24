@@ -66,17 +66,17 @@ the Scribble protocol for Buyer-Seller
 
 
 #Usecases:
-	-ATM
-	-Travel Agency
-	-Bookstore
-	-Simple Mail Transfer Protocol
-	-Domain Name System
-	-Network Topologies
-	-Redis
-	-SILL usecases
-	-File Access Protocol
-	-Python Benchmark
-	-Cache Coherency Protocol
+	* -ATM
+* 	-Travel Agency
+* 	-Bookstore
+* 	-Simple Mail Transfer Protocol
+* 	-Domain Name System
+* 	-Network Topologies
+* 	-Redis
+* 	-SILL usecases
+* 	-File Access Protocol
+* 	-Python Benchmark
+* 	-Cache Coherency Protocol
 		
 
 #Responsibilities:
