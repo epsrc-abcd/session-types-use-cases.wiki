@@ -55,14 +55,14 @@ the Scribble protocol for Buyer-Seller
 
 
 #Application Domains:
-		Business Protocols
-		Network Applications
-		Systems
-		Operating Systems
-		Data Structures and Algorithms
-		Hardware
-		Programming paradigms
-		Security
+		* Business Protocols
+* 		Network Applications
+* 		Systems
+* 		Operating Systems
+* 		Data Structures and Algorithms
+* 		Hardware
+* 		Programming paradigms
+* 		Security
 
 
 #Usecases:
