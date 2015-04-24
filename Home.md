@@ -45,11 +45,10 @@ the Scribble protocol for Buyer-Seller
  * Erlang
  * se-pi
 
-
-		Requirement 1 is obligatory
-		At least one of the requirements from 2, 3, 4, 5 is obligatory
-		Requirements 6, 7, 8 are optional
-		Requirement 9 is obligatory for at least one implementation tool
+Requirement 1 is obligatory
+At least one of the requirements from 2, 3, 4, 5 is obligatory
+Requirements 6, 7, 8 are optional
+Requirement 9 is obligatory for at least one implementation tool
 
 
 #Application Domains:
