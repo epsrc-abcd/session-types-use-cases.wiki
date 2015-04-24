@@ -28,13 +28,13 @@ the Scribble protocol for Buyer-Seller
 #Repository Requirements:
 1.  		Physical Language Description
 1.  		Session Type
-1.  		Scribble
+1.  	Scribble
 1.  	Pabble
 1.  	Typestate
-1.  	Global Graphs
+1.  Global Graphs
 1.  		State Machine
 1.  		Any other visual representation
-1.  		Implementation
+1. 	Implementation
                 LINKS
   		SILL
   		Haskell
