@@ -55,7 +55,7 @@ the Scribble protocol for Buyer-Seller
 
 
 #Application Domains:
-		* Business Protocols
+*               Business Protocols
 * 		Network Applications
 * 		Systems
 * 		Operating Systems
