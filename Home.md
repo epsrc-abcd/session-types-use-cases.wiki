@@ -12,7 +12,7 @@ Coordinating Commitee:
 Repository Link:
 		https://github.com/epsrc-abcd/session-types-use-cases
 
-Repository:
+#Repository:
 		will be structured as a set of folders with each folder
 		corresponding to a use-case.
 
@@ -23,7 +23,7 @@ Repository:
 			folder Buyer-Seller/Scribble contains the Scribble protocol for Buyer-Seller
 
 
-Repository Requirements:
+#Repository Requirements:
 		1. Physical Language Description
 		2. Session Type
 		3. Scribble
@@ -52,7 +52,7 @@ Repository Requirements:
 		Requirement 9 is obligatory for at least one implementation tool
 
 
-Application Domains:
+#Application Domains:
 		Business Protocols
 		Network Applications
 		Systems
@@ -63,21 +63,21 @@ Application Domains:
 		Security
 
 
-Usecases:
-		ATM
-		Travel Agency
-		Bookstore
-		Simple Mail Transfer Protocol
-		Domain Name System
-		Network Topologies
-		Redis
-		SILL usecases
-		File Access Protocol
-		Python Benchmark
-		Cache Coherency Protocol
+#Usecases:
+		-ATM
+		-Travel Agency
+		-Bookstore
+		-Simple Mail Transfer Protocol
+		-Domain Name System
+		-Network Topologies
+		-Redis
+		-SILL usecases
+		-File Access Protocol
+		-Python Benchmark
+		-Cache Coherency Protocol
 
 
-Responsibilities:
+#Responsibilities:
 		Usecase:	Simple Mail Transfer Protocol	Domain: Network Protocols
 		Requirements:	Physical Language Description (rfc reference)
 				Scribble
