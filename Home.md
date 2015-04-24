@@ -66,8 +66,8 @@ the Scribble protocol for Buyer-Seller
 
 
 #Usecases:
-*ATM
-*Travel Agency
+	*ATM
+	*Travel Agency
 *Bookstore
 *Simple Mail Transfer Protocol
 *Domain Name System
