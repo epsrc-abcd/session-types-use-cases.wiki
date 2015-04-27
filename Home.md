@@ -83,24 +83,24 @@ Usecase|	Simple Mail Transfer Protocol
 Domain| 	Network Protocols   
 Requirements|	Physical Language Description (rfc reference)  
                 Scribble  
-Implementation:	Session Java:	Ray  
-                Mungo:Ornela  
-                LINKS:	Sam   
+Implementation|	Session Java:	Ray  
+              |  Mungo:Ornela  
+              |  LINKS:	Sam   
 
-Usecase:	Redis				
-Domain: 	Data Structures and Algorithms
-Responsibility:	Roly
-Requirements:	Physical Language Description
+Usecase|	Redis				
+Domain| 	Data Structures and Algorithms
+Responsibility|	Roly
+Requirements|	Physical Language Description
+	    | 	Scribble
+	    |	State Machine
+Implementation| Mungo
+
+
+Usecase|	Domain Name System		
+Domain|         Network Protocols
+Responsibility|	Simon Fowler
+Requirements|	Physical Language Description
 		Scribble
 		State Machine
-Implementation: Mungo
-
-
-Usecase:	Domain Name System		
-Domain:         Network Protocols
-Responsibility:	Simon Fowler
-Requirements:	Physical Language Description
-		Scribble
-		State Machine
-Implementation: Erlang
+Implementation| Erlang
 
