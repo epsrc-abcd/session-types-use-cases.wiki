@@ -51,30 +51,29 @@ Requirement 9 is obligatory for at least one implementation tool
 
 
 #Application Domains
-*               Business Protocols
-* 		Network Applications
-* 		Systems
-* 		Operating Systems
-* 		Data Structures and Algorithms
-* 		Hardware
-* 		Programming paradigms
-* 		Security
+* Business Protocols
+* Network Applications
+* Systems
+* Operating Systems
+* Data Structures and Algorithms
+* Hardware
+* Programming paradigms
+* Security
 
 
 #Usecases
-*       ATM
-* 	Travel Agency
-* 	Bookstore
-* 	Simple Mail Transfer Protocol
-* 	Domain Name System
-* 	Network Topologies
-* 	Redis
-* 	SILL usecases
-* 	File Access Protocol
-* 	Python Benchmark
-* 	Cache Coherency Protocol
+* ATM
+* Travel Agency
+* Bookstore
+* Simple Mail Transfer Protocol
+* Domain Name System
+* Network Topologies
+* Redis
+* SILL usecases
+* File Access Protocol
+* Python Benchmark
+* Cache Coherency Protocol
 		
-
 #Responsibilities
                |  Description             
 ---------------|---------------------------
