@@ -25,7 +25,7 @@ the Scribble protocol for Buyer-Seller
 
 
 #Repository Requirements
-1. Physical Language Description
+1. English Description
 1. Session Type
 1. Scribble
 1. Pabble
