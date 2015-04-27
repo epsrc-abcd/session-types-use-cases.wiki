@@ -1,17 +1,17 @@
 Welcome to the session-types-use-cases wiki!
 
-#Objective:
+#Objective
 Compile a set of use-cases for sessions
 
-#Coordinating Commitee:
+#Coordinating Commitee
 * Dimitrios Kouzapas
 * Rumyana Neykova
 * Sam Lindley
 
-#Repository Link:
+#Repository Link
 https://github.com/epsrc-abcd/session-types-use-cases
 
-#Repository:
+#Repository
 * will be structured as a set of folders with each folder
 corresponding to a use-case.
 
@@ -24,7 +24,7 @@ folder Buyer-Seller/Scribble contains
 the Scribble protocol for Buyer-Seller
 
 
-#Repository Requirements:
+#Repository Requirements
 1. Physical Language Description
 1. Session Type
 1. Scribble
@@ -50,7 +50,7 @@ Requirements 6, 7, 8 are optional
 Requirement 9 is obligatory for at least one implementation tool
 
 
-#Application Domains:
+#Application Domains
 *               Business Protocols
 * 		Network Applications
 * 		Systems
@@ -61,7 +61,7 @@ Requirement 9 is obligatory for at least one implementation tool
 * 		Security
 
 
-#Usecases:
+#Usecases
 *       ATM
 * 	Travel Agency
 * 	Bookstore
@@ -75,7 +75,7 @@ Requirement 9 is obligatory for at least one implementation tool
 * 	Cache Coherency Protocol
 		
 
-#Responsibilities:
+#Responsibilities
                |  Description             
 ---------------|---------------------------
 **Usecase**|	Simple Mail Transfer Protocol 	
