@@ -102,75 +102,63 @@ Requirements|	Physical Language Description
 Implementation| Erlang
 **Usecase**|	Travel Agency			
 Domain| Network Application
-		Responsibility|	Ray
-		Requirements|	Physical Language Description
-				Session Types
-				Sequence Diagram
-		Implementation| Session Java
-
+Responsibility|	Ray
+Requirements|	Physical Language Description
+		|Session Types
+                |Sequence Diagram
+Implementation| Session Java
 **Usecase**|	Bookstore			
 Domain| Network Application
-		Responsibility|	Dimitris
-		Requirements|	Physical Language Description
-				Session Types
-				Scribble
-				Sequence Diagram
-		Implementation|
-				Session Java| Ray
-				Mungo| Dimitris
-
-
+Responsibility|	Dimitris
+Requirements|	Physical Language Description
+          	|Session Types
+		|Scribble
+                |Sequence Diagram
+Implementation| Session Java: Ray
+		|Mungo: Dimitris
 **Usecase**|	Network Topologies		
 Domain| 		Systems
 Responsibility| 	Nick
 Requirements|	Physical Language Description
-					Pabble
-					Diagrams (if any)
+		|Pabble
+		|Diagrams (if any)
 Implementation|	MPI
-
-
 **Usecase**|	Data Structures			
-Domain| 		Data Structures and Algorithms
+Domain|         Data Structures and Algorithms
 Responsibility|	Dimitris
 Requirements|	Physical Language Description
-					Session Types
-					Typestate
+		|Session Types
+		|Typestate
 Implementation|	Mungo
-					SILL
-
+		|SILL
 **Usecase**|	Needham-Shroeder		
 Domain| Security
 Responsibility|	Rumi
 Requirements|	Physical Language Description (reference)
-			Session Type
+		|Session Type
 Implementation|	SILL - Add Link to SILL usecases
-
 **Usecase**|	Concurrency Algorithms		
 Domain| Data Structures and Algorithms
 Responsibility|	Rumi
 Requirements|	Physical Language Description (reference your paper)
-					Scribble
-					Graphical Representation
+		|Scribble
+		|Graphical Representation
 Implementation|	Python
-
-
 **Usecase**|	File Access Protocol		
-Domain| 		Data Structures/OS
-Responsibility		Dimitris
+Domain| 	Data Structures/OS
+Responsibility| Dimitris
 Requirements|	Physical Language Description
-  		Typestate
+  		|Typestate
 Implementation|	Mungo
-
 **Usecase**|	ATM				
 Domain| Network Applications
 Responsibility|	Sam
 Requirements|	Physical Language Description
-				Session Type
+		|Session Type
 Implementation|	LINKS
-
 **Usecase**|	Cache Coherency Protocol	
 Domain|	Hardware
 Responsibility|	Dimitris
 Requirements|	Physical Language Description
-		Scribble
+		|Scribble
 Implementation|	No implementation
