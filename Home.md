@@ -10,7 +10,7 @@ Use-cases for Sessions
 		Sam Lindley
 
 #Repository Link:
-		https://github.com/epsrc-abcd/session-types-use-cases
+https://github.com/epsrc-abcd/session-types-use-cases
 
 #Repository:
 		will be structured as a set of folders with each folder
