@@ -79,7 +79,7 @@ Requirement 9 is obligatory for at least one implementation tool
 ---------------|---------------------------
 **Usecase**|	Simple Mail Transfer Protocol 	
 Domain| 	Network Protocols   
-Requirements|	Physical Language Description (rfc reference)  
+Requirements|	English Description (rfc reference)  
                 |Scribble  
 Implementation|	Session Java:	Ray  
                 |Mungo:Ornela  
@@ -87,28 +87,28 @@ Implementation|	Session Java:	Ray
 **Usecase**|	Redis				
 Domain| 	Data Structures and Algorithms
 Responsibility|	Roly
-Requirements|	Physical Language Description
+Requirements|	English Description
 	        |Scribble
 	        |State Machine
 Implementation| Mungo
 **Usecase**|	Domain Name System		
 Domain|         Network Protocols
 Responsibility|	Simon Fowler
-Requirements|	Physical Language Description
+Requirements|	English Description
 	  	|Scribble
 		|State Machine
 Implementation| Erlang
 **Usecase**|	Travel Agency			
 Domain| Network Application
 Responsibility|	Ray
-Requirements|	Physical Language Description
+Requirements|	English Description
 		|Session Types
                 |Sequence Diagram
 Implementation| Session Java
 **Usecase**|	Bookstore			
 Domain| Network Application
 Responsibility|	Dimitris
-Requirements|	Physical Language Description
+Requirements|	English Description
           	|Session Types
 		|Scribble
                 |Sequence Diagram
@@ -117,14 +117,14 @@ Implementation| Session Java: Ray
 **Usecase**|	Network Topologies		
 Domain| 		Systems
 Responsibility| 	Nick
-Requirements|	Physical Language Description
+Requirements|	English Description
 		|Pabble
 		|Diagrams (if any)
 Implementation|	MPI
 **Usecase**|	Data Structures			
 Domain|         Data Structures and Algorithms
 Responsibility|	Dimitris
-Requirements|	Physical Language Description
+Requirements|	English Description
 		|Session Types
 		|Typestate
 Implementation|	Mungo
@@ -132,31 +132,31 @@ Implementation|	Mungo
 **Usecase**|	Needham-Shroeder		
 Domain| Security
 Responsibility|	Rumi
-Requirements|	Physical Language Description (reference)
+Requirements|	English Description (reference)
 		|Session Type
 Implementation|	SILL - Add Link to SILL usecases
 **Usecase**|	Concurrency Algorithms		
 Domain| Data Structures and Algorithms
 Responsibility|	Rumi
-Requirements|	Physical Language Description (reference your paper)
+Requirements|	English Description (reference your paper)
 		|Scribble
 		|Graphical Representation
 Implementation|	Python
 **Usecase**|	File Access Protocol		
 Domain| 	Data Structures/OS
 Responsibility| Dimitris
-Requirements|	Physical Language Description
+Requirements|	English Description
   		|Typestate
 Implementation|	Mungo
 **Usecase**|	ATM				
 Domain| Network Applications
 Responsibility|	Sam
-Requirements|	Physical Language Description
+Requirements|	English Description
 		|Session Type
 Implementation|	LINKS
 **Usecase**|	Cache Coherency Protocol	
 Domain|	Hardware
 Responsibility|	Dimitris
-Requirements|	Physical Language Description
+Requirements|	English Description
 		|Scribble
 Implementation|	No implementation
