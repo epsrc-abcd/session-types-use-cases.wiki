@@ -77,7 +77,7 @@ Requirement 9 is obligatory for at least one implementation tool
 		
 
 #Responsibilities:
-       |
+               |               
 ---------------|---------------------------
 **Usecase**|	Simple Mail Transfer Protocol 	
 Domain| 	Network Protocols   
